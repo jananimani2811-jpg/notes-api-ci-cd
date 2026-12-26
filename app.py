@@ -10,7 +10,7 @@ next_id = 1
 
 @app.get("/health")
 def health():
-    return jsonify({"status": "ok"})
+    return jsonify({"status": "ok", "version": "v2"})
 
 
 @app.get("/notes")
